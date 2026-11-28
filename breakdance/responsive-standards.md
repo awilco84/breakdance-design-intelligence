@@ -1,5 +1,11 @@
 # Responsive Standards
 
+> **Architecture for phases 5 and 6 of [`../SKILL.md`](../SKILL.md)**.
+>
+> **Principle behind it:** [`../core/responsive-design.md`](../core/responsive-design.md) - **Breakpoint list, and why fluid values beat overrides:** [`platform-constraints.md`](platform-constraints.md)
+> **Classes it applies to:** [`global-styles.md`](global-styles.md), [`component-standards.md`](component-standards.md)
+> **Swept at Gate 5:** section 4 of [`../templates/design-review.md`](../templates/design-review.md)
+
 ## Source of truth
 
 Set base values at the desktop level, then make focused overrides at smaller Breakdance breakpoints only where the layout or content needs a different treatment. Responsive styling should be owned by the same token, selector, or component that owns the desktop rule.

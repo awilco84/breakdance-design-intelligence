@@ -1,5 +1,10 @@
 # Responsive Design
 
+> **Standard - content priority as available space changes.** Applies at every phase of [`../SKILL.md`](../SKILL.md).
+>
+> **Implemented through:** [`../breakdance/global-styles.md`](../breakdance/global-styles.md), [`../breakdance/component-standards.md`](../breakdance/component-standards.md), [`../breakdance/responsive-standards.md`](../breakdance/responsive-standards.md)
+> **Checked at Gate 5:** [`../templates/design-review.md`](../templates/design-review.md)
+
 ## Principle
 
 Responsive design is not shrinking a desktop composition. It is preserving the content’s priority, clarity, and usability as the available space changes.

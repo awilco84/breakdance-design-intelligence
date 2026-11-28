@@ -1,5 +1,14 @@
 # Creative Direction
 
+> **Phase 4 of [`../SKILL.md`](../SKILL.md)** - ends at **Gate 3, Creative direction** ([`approval-process.md`](approval-process.md)).
+>
+> **Inputs:** `design-analysis.md` from [`design-analysis.md`](design-analysis.md); the approved brand platform
+> **Use:** [`../templates/creative-brief.md`](../templates/creative-brief.md) - Part 1 is the packet given to both reviewing models, Part 3 is the review record
+> **Review loop:** [`../breakdance/mcp-instructions.md`](../breakdance/mcp-instructions.md)
+> **Standards:** [`../core/typography.md`](../core/typography.md), [`../core/visual-hierarchy.md`](../core/visual-hierarchy.md)
+> **Produces:** `creative-brief.md` - one recommended direction with its decision record
+> **Next:** [`design-system.md`](design-system.md) (phase 5)
+
 ## Purpose
 
 Choose a visual and editorial territory that expresses the approved brand platform and makes the intended conversion path easier to understand.

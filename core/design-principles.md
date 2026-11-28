@@ -1,5 +1,10 @@
 # Design Principles
 
+> **Standard - eight checks, each with its test question.** Applies at every phase of [`../SKILL.md`](../SKILL.md).
+>
+> **Implemented through:** [`../breakdance/global-styles.md`](../breakdance/global-styles.md), [`../breakdance/component-standards.md`](../breakdance/component-standards.md), [`../breakdance/responsive-standards.md`](../breakdance/responsive-standards.md)
+> **Checked at Gate 5:** [`../templates/design-review.md`](../templates/design-review.md)
+
 ## 1. Make the message scannable
 
 Visitors scan before they read. Use descriptive headings, short supporting copy, meaningful labels, and visual grouping so the main idea survives a five-second glance.

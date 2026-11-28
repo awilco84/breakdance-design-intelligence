@@ -1,5 +1,12 @@
 # Brand Analysis
 
+> **Phase 2 of [`../SKILL.md`](../SKILL.md)** - ends at **Gate 2, Brand platform** ([`approval-process.md`](approval-process.md)).
+>
+> **Inputs:** `client-research.md` from [`research-process.md`](research-process.md); the company-status brief
+> **Standards:** [`../core/design-philosophy.md`](../core/design-philosophy.md), "Brand before trend"
+> **Produces:** the brand platform - audience, promise, differentiator, personality, proof strategy, cues to preserve and cues to avoid
+> **Next:** [`design-analysis.md`](design-analysis.md) (phase 3)
+
 ## Purpose
 
 Define what makes the company recognizable and credible so the new site feels like an evolution with intention, not a generic replacement.

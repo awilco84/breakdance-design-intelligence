@@ -1,9 +1,16 @@
 # Client Research Report
 
-> Prepared for: [Company / project]  
-> Research date: [YYYY-MM-DD]  
-> Prepared by: [Name / model]  
-> Sources reviewed through: [YYYY-MM-DD]
+> **Gate 1 deliverable** (`../client-workflow/approval-process.md`). The client decides goals, audience, offer, scope, and factual accuracy.
+>
+> **Process:** `../client-workflow/research-process.md` (phase 1 of `../SKILL.md`)
+> **Briefed by:** `gemini-client-research-prompt.md`
+> **Saved as:** `client-research.md` in the client's project folder — never in this skill
+> **Next:** `../client-workflow/brand-analysis.md` (Gate 2), then `design-analysis.md` (phase 3)
+
+- Prepared for: [Company / project]
+- Research date: [YYYY-MM-DD]
+- Prepared by: [Name / model]
+- Sources reviewed through: [YYYY-MM-DD]
 
 ## Executive summary
 

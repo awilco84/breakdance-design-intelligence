@@ -1,5 +1,11 @@
 # Component Standards
 
+> **Architecture for phases 5 and 6 of [`../SKILL.md`](../SKILL.md)**.
+>
+> **Tokens and class layers:** [`global-styles.md`](global-styles.md) - **Platform behavior:** [`platform-constraints.md`](platform-constraints.md) - **Responsive:** [`responsive-standards.md`](responsive-standards.md)
+> **Why nothing is pre-built or pre-valued:** [`../design-library/README.md`](../design-library/README.md)
+> **Recorded in:** section 5 of [`../templates/design-system-spec.md`](../templates/design-system-spec.md) - **Rendered with live examples in:** [`../templates/design-system-page.md`](../templates/design-system-page.md) - **Reviewed at Gate 5:** sections 3 and 7 of [`../templates/design-review.md`](../templates/design-review.md)
+
 ## Default implementation hierarchy
 
 Choose the least custom solution that preserves the intended experience:
@@ -11,6 +17,8 @@ Choose the least custom solution that preserves the intended experience:
 5. **Custom CSS or code** — use only for a documented platform limitation, advanced interaction, or third-party integration.
 
 Do not recreate a native element’s behavior with generic containers and code just to gain styling freedom. Use specialized elements for menus, forms, loops, media, tabs, accordions, and other behaviors Breakdance already owns.
+
+Levels 2 and 3 are built on the token roles and class layers in `global-styles.md`. Those roles are the same on every project; their values are not. Build them in the client's own site from that client's approved creative brief — there is no shared starter set to import, and `../design-library/README.md` explains why.
 
 ## Core element choices
 

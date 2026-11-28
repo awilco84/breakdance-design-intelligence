@@ -1,5 +1,11 @@
 # AI Collaboration Instructions
 
+> **The review loop for phase 4 of [`../SKILL.md`](../SKILL.md)** - Gate 3, Creative direction.
+>
+> **Inputs:** `client-research.md` and `design-analysis.md` from [`../client-workflow/design-analysis.md`](../client-workflow/design-analysis.md)
+> **Packet and record:** Parts 1 and 3 of [`../templates/creative-brief.md`](../templates/creative-brief.md)
+> **Hands off to:** [`../client-workflow/design-system.md`](../client-workflow/design-system.md) (phase 5), via [`global-styles.md`](global-styles.md) and [`component-standards.md`](component-standards.md)
+
 ## Role
 
 Use AI collaboration to pressure-test a company-specific design direction, not to mass-produce generic style ideas. The company-status Markdown file in the client project is the briefing source for every review.

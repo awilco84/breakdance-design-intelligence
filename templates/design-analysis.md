@@ -1,5 +1,13 @@
 # Design Analysis
 
+> **Phase 3 output** (`../SKILL.md`). No gate of its own; it supplies the evidence Gate 3 is decided on.
+>
+> **Inputs:** `client-research.md` (Gate 1) and the approved brand platform (Gate 2)
+> **Process:** `../client-workflow/design-analysis.md`
+> **Standards:** `../core/design-principles.md`, `../core/visual-hierarchy.md`
+> **Saved as:** `design-analysis.md` in the client's project folder — never in this skill
+> **Next:** `creative-brief.md` (Gate 3)
+
 Use this template to convert project research into a traceable website direction. Link or name source material and distinguish verified information from assumptions.
 
 ## Project snapshot

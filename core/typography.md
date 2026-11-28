@@ -1,5 +1,10 @@
 # Typography
 
+> **Standard - type roles, scale, measure, and accessibility.** Applies at every phase of [`../SKILL.md`](../SKILL.md).
+>
+> **Implemented through:** [`../breakdance/global-styles.md`](../breakdance/global-styles.md), [`../breakdance/component-standards.md`](../breakdance/component-standards.md), [`../breakdance/responsive-standards.md`](../breakdance/responsive-standards.md)
+> **Checked at Gate 5:** [`../templates/design-review.md`](../templates/design-review.md)
+
 ## Role
 
 Typography carries most of a website’s meaning. It should express the brand’s character while staying effortless to read across devices, content lengths, and accessibility needs.

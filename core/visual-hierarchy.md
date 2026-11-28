@@ -1,5 +1,10 @@
 # Visual Hierarchy
 
+> **Standard - reading order and the levers that control it.** Applies at every phase of [`../SKILL.md`](../SKILL.md).
+>
+> **Implemented through:** [`../breakdance/global-styles.md`](../breakdance/global-styles.md), [`../breakdance/component-standards.md`](../breakdance/component-standards.md), [`../breakdance/responsive-standards.md`](../breakdance/responsive-standards.md)
+> **Checked at Gate 5:** [`../templates/design-review.md`](../templates/design-review.md)
+
 ## Goal
 
 Visual hierarchy controls the order in which people notice, understand, and act. It is the main tool for turning a page from a collection of content into a guided experience.

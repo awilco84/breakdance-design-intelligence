@@ -1,5 +1,10 @@
 # Design Philosophy
 
+> **Standard - the standard every page must meet.** Applies at every phase of [`../SKILL.md`](../SKILL.md).
+>
+> **Implemented through:** [`../breakdance/global-styles.md`](../breakdance/global-styles.md), [`../breakdance/component-standards.md`](../breakdance/component-standards.md), [`../breakdance/responsive-standards.md`](../breakdance/responsive-standards.md)
+> **Checked at Gate 5:** [`../templates/design-review.md`](../templates/design-review.md)
+
 ## Purpose
 
 Create websites that make a business feel immediately credible, easy to understand, and easy to choose. A site is not decoration added after strategy; it is a decision-making tool for the visitor and a sales asset for the client.

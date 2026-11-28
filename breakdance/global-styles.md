@@ -1,5 +1,12 @@
 # Global Styles
 
+> **Architecture for phase 5 of [`../SKILL.md`](../SKILL.md)** - Gate 4, Design system.
+>
+> **Why these rules exist:** [`platform-constraints.md`](platform-constraints.md)
+> **Components:** [`component-standards.md`](component-standards.md) - **Responsive:** [`responsive-standards.md`](responsive-standards.md)
+> **Why token values are never carried in from another project:** [`../design-library/README.md`](../design-library/README.md)
+> **Recorded in:** [`../templates/design-system-spec.md`](../templates/design-system-spec.md) - **Rendered and indexed in:** [`../templates/design-system-page.md`](../templates/design-system-page.md) - **Audited at Gate 5:** section 2 of [`../templates/design-review.md`](../templates/design-review.md)
+
 ## Rule of ownership
 
 Define a style at the highest level that truthfully owns it. A brand-wide decision belongs in Global Settings; a repeated visual pattern belongs in a selector or preset; a single meaningful exception may live on the element. Do not solve a shared problem with repeated local styling.
@@ -40,10 +47,15 @@ Use selector collections to organize shared classes. Keep names readable, lowerc
 
 | Collection | Prefix | Examples |
 | --- | --- | --- |
+| Type roles | `t-` | `t-display`, `t-h2`, `t-body`, `t-label`, `t-measure` |
 | Layout | `l-` | `l-section`, `l-container`, `l-stack` |
 | Components | `c-` | `c-card`, `c-button`, `c-faq` |
 | Utilities | `u-` | `u-text-center`, `u-sr-only` |
 | States | `is-` / `has-` | `is-active`, `has-media` |
+
+The type layer is separate from components on purpose. A text style is chosen by the role the content plays, independently of the HTML tag the document outline requires, so a card title and a section heading can share one role without sharing a component. Keeping type out of the component layer is what stops each new section inventing its own sizes.
+
+Every class also carries the site's prefix. A site has exactly one, returned as `css_prefix` by `site-info` and `get-css-selectors`; read it rather than inventing one, and record a new prefix only when establishing the design system for the first time. See `platform-constraints.md`, "One prefix per site".
 
 Use one component class plus a small number of purposeful modifiers, such as `c-card c-card--featured`. Avoid page-specific class names and long chains of utility classes used as a substitute for a component.
 

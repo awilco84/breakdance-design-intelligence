@@ -1,5 +1,13 @@
 # Design Analysis
 
+> **Phase 3 of [`../SKILL.md`](../SKILL.md)** - no gate of its own; it supplies the evidence Gate 3 is decided on.
+>
+> **Inputs:** `client-research.md` from [`research-process.md`](research-process.md); the approved brand platform from [`brand-analysis.md`](brand-analysis.md)
+> **Use:** [`../templates/design-analysis.md`](../templates/design-analysis.md)
+> **Standards:** [`../core/design-principles.md`](../core/design-principles.md), [`../core/visual-hierarchy.md`](../core/visual-hierarchy.md)
+> **Produces:** `design-analysis.md` in the client project folder - prioritized design requirements and a decision log
+> **Next:** [`creative-direction.md`](creative-direction.md) (phase 4)
+
 ## Purpose
 
 Turn company research into a traceable set of website design decisions. Analysis should explain what the site needs to communicate, what evidence supports the direction, and how the direction will appear in pages and components.
