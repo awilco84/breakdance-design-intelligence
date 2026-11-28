@@ -34,6 +34,9 @@ Design direction should connect these five things:
 4. The content and proof already available
 5. The website behavior needed to earn the next action
 
+## Client research workflow
+
+Use `client-workflow/research-process.md` to run the research phase. Gemini is the primary research analyst for web and client-provided materials. Give it `templates/gemini-client-research-prompt.md` and the client-status brief; have it create a detailed `client-research.md` using `templates/client-research.md`. NotebookLM is an optional source-grounded aid when a useful client collection is available. Review the resulting citations, limitations, and open questions before using findings in design analysis. Do not treat Gemini's recommendations as client-approved decisions.
 ## Cross-model review loop
 
 When Gemini and Claude are available to the workflow, use them as independent reviewers rather than as sources of interchangeable copy:
@@ -69,3 +72,4 @@ Follow the standards in `breakdance/` and the principles in `core/`.
 ## Quality bar
 
 The final system must make it easy to build a coherent website without copying local styles from section to section. It should make a visitor understand the business, trust its claims, and know the next action—on any screen size.
+

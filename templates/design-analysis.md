@@ -1,0 +1,80 @@
+# Design Analysis
+
+Use this template to convert project research into a traceable website direction. Link or name source material and distinguish verified information from assumptions.
+
+## Project snapshot
+
+- Company and project:
+- Analysis date and author:
+- Business goal:
+- Primary audience:
+- Primary conversion action:
+- Scope and constraints:
+
+## Executive summary
+
+- Current state:
+- Main opportunity:
+- Recommended direction:
+- Highest-priority risk or unknown:
+
+## Evidence reviewed
+
+| Source | Type | Date reviewed | What it can support | Limitations |
+| --- | --- | --- | --- | --- |
+
+## Audience and decision context
+
+- What visitors are trying to accomplish:
+- Questions they need answered:
+- Hesitations or decision barriers:
+- Evidence for these points:
+- Hypotheses to validate:
+
+## Current experience findings
+
+| Page or element | Observation | Visitor impact | Evidence / confidence | Recommended response |
+| --- | --- | --- | --- | --- |
+
+## Brand and market signals
+
+- Cues to retain:
+- Cues to refine:
+- Cues to replace:
+- Category conventions:
+- Credible differentiation opportunity:
+- Supporting examples and sources:
+
+## Prioritized requirements
+
+| Priority | Requirement | Why it matters | Confidence | Effort / dependency |
+| --- | --- | --- | --- | --- |
+
+## Recommended direction
+
+- Positioning and key message:
+- Visual character:
+- Content and page structure:
+- Proof strategy:
+- Primary and secondary actions:
+- Interaction and motion:
+- Responsive and accessibility needs:
+- Breakdance implementation implications:
+
+## Decision log
+
+| Decision | Evidence or goal | Alternatives considered | Reason | Status |
+| --- | --- | --- | --- | --- |
+
+## Assumptions and open questions
+
+- Assumption or question:
+- Why it matters:
+- How to validate:
+- Owner / timing:
+
+## Next steps
+
+1. [Action] — [owner / dependency]
+2. [Action] — [owner / dependency]
+3. [Action] — [owner / dependency]

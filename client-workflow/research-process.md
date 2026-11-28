@@ -1,30 +1,19 @@
 # Research Process
 
-## Purpose
+## Goal
 
-Turn the company’s current reality into design evidence before proposing a visual direction or page structure.
+Gather reliable, relevant evidence that helps the design team understand the client, its visitors, and the website's job. The research handoff should make it clear what is known, what is inferred, and what needs validation.
 
-## Input
+## Workflow
 
-Start with the client project’s `company-status.md`. Read it before researching. It establishes the known business goals, audience, offer, existing media presence, proof, constraints, and open questions.
+1. **Read the client brief and project files.** Record the business goal, offer, audience, geography, conversion action, known proof, assets, and constraints. List missing context before research.
+2. **Prepare the Gemini handoff.** Use `../templates/gemini-client-research-prompt.md`. Include the company-status brief and accessible project materials. Give the prompt the client project folder path and report destination when Gemini has file access.
+3. **Research across the full scope.** Cover the company and offer, audience and decision context, brand and public media, current website and user experience, competitors and alternatives, and relevant market context. Review client/web sources. NotebookLM may be used when a useful source collection is available; it is optional and its underlying sources should be cited.
+4. **Prioritize and verify sources.** Prefer client materials and official sources for the client's own facts and authoritative claims. Use reputable independent sources for context. Track direct links or file paths, source dates, access dates, and limitations. Verify important claims and disclose conflicts.
+5. **Separate evidence types.** Keep observations, client-stated claims, corroborated facts, interpretations, hypotheses, and recommendations distinct. Mark confidence and avoid inventing audience insights or results.
+6. **Produce the report.** Use `../templates/client-research.md` as the detailed Markdown report structure. Save as `client-research.md` in the client project when file access permits; otherwise return complete Markdown content for saving there.
+7. **Review before handoff.** Check citations, dates, unsupported claims, gaps, and whether recommendations follow from evidence. The report informs design analysis; it does not approve a creative direction or replace client validation.
 
-## Research checklist
+## Research handoff
 
-- Review the current website, social channels, campaigns, imagery, video, and existing brand assets.
-- Identify the offer, primary audience, desired next action, customer hesitation, and available proof.
-- Review a small, relevant competitor set for positioning patterns—not to copy their look.
-- Capture what should be retained, refined, or deliberately changed from the current presence.
-- Separate observed facts from interpretation and working assumptions.
-
-## Output
-
-Produce a short current-state summary with four parts:
-
-| Area | Capture |
-| --- | --- |
-| Strengths | Credible assets, recognizable cues, proof, and messages worth keeping |
-| Gaps | Clarity, trust, content, UX, visual, or technical weaknesses |
-| Opportunities | High-value ways the site could improve understanding or conversion |
-| Risks | Unsupported claims, missing assets, stakeholder conflict, scope, or compliance concerns |
-
-End with the most important design question to solve. Do not move to creative direction until the goal and primary conversion action are understood.
+Pass the completed `client-research.md` and source materials to design analysis. Carry forward the highest-priority findings, source links, confidence, limitations, open questions, and recommendations. See `design-analysis.md` for synthesis into design requirements and decisions.
